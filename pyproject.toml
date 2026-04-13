@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-pink-blush-overlay"
+description = "Webtoon-style pink airbrush overlay on skin areas. Simulates overlay-layer pink airbrush post-processing."
+version = "1.0.0"
+license = "MIT"
+
+[project.urls]
+Repository = "https://github.com/yourusername/ComfyUI-PinkBlushOverlay"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "Pink Blush Overlay"
+Icon = ""
